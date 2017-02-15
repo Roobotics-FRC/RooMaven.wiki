@@ -18,17 +18,21 @@
 # Using the Dependency in Gradle
 
 1. In your Gradle build file, add the Maven repository `https://raw.githubusercontent.com/Roobotics-FRC/RooMaven/master` as shown below:
-```groovy
-repositories {
-    mavenCentral()
-    maven { url 'https://raw.githubusercontent.com/Roobotics-FRC/RooMaven/master' }
-    ...
-}
-```
+
+    ```groovy
+    repositories {
+        mavenCentral()
+        maven { url 'https://raw.githubusercontent.com/Roobotics-FRC/RooMaven/master' }
+        ...
+    }
+    ```
+
 2. In your Gradle dependencies, add the following line, substituting in the correct values (which you entered in earlier when installing the dependency):
-```groovy
-dependencies {
-    compile group: '{GROUP-ID}', name: '{ARTIFACT-NAME}', version: '{VERSION}'
-}
-```
+
+    ```groovy
+    dependencies {
+        compile group: '{GROUP-ID}', name: '{ARTIFACT-NAME}', version: '{VERSION}'
+    }
+    ```
+
 3. Build and cross your fingers…
